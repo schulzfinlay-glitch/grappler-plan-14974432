@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Foldline">
+  <!-- The valley fold: a sheet, its fold line (dashed, as in folding
+       diagrams), and the corner folded over along it. 64 grid, 6 unit margin. -->
+  <path d="M6 6h52v28L34 58H6z" fill="currentColor"/>
+  <path d="M58 34 34 58V40a6 6 0 0 1 6-6z" fill="#c8f03c"/>
+  <path d="M10 54 54 10" stroke="#f1efe9" stroke-width="3" stroke-dasharray="5 5" stroke-linecap="round"/>
+</svg>

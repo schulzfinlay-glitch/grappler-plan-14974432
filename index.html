@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Your posts for approval · Foldline</title>
+<link rel="icon" href="assets/foldline-mark.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Geist:wght@400..600&family=Anybody:wdth,wght@50..150,600..900&family=Hanken+Grotesk:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="approve.css">
+</head>
+<body>
+<a class="skip" href="#posts">Skip to the posts</a>
+
+<header class="top">
+  <a class="brand" href="#" aria-label="Foldline">
+    <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M6 6h52v28L34 58H6z" fill="currentColor"/><path d="M58 34 34 58V40a6 6 0 0 1 6-6z" fill="#c8f03c"/><path d="M10 54 54 10" stroke="#f1efe9" stroke-width="3" stroke-dasharray="5 5" stroke-linecap="round"/></svg>
+    <span>Foldline</span>
+  </a>
+  <p class="top-who" id="top-who"></p>
+</header>
+
+<main>
+  <section class="intro" aria-labelledby="title">
+    <p class="kicker" id="kicker"></p>
+    <h1 id="title">Your posts.</h1>
+    <p class="lede" id="lede"></p>
+    <p class="rule" id="rule"></p>
+  </section>
+
+  <section class="board" aria-label="Where you're up to">
+    <div class="tally">
+      <div class="tally-bar" aria-hidden="true"><span class="bar-ok" id="bar-ok"></span><span class="bar-ch" id="bar-ch"></span></div>
+      <p id="tally-text" aria-live="polite"></p>
+    </div>
+    <div class="needs-cta" id="needs-cta">
+      <p><strong id="needs-count"></strong> <span id="needs-line"></span></p>
+      <button class="btn btn-line" type="button" id="open-needs">Answer them in one go</button>
+    </div>
+    <div class="views" role="tablist" aria-label="View">
+      <button role="tab" aria-selected="true" data-mode="plan">Month plan</button>
+      <button role="tab" aria-selected="false" data-mode="posts">Draft posts</button>
+    </div>
+    <div class="filters" role="group" aria-label="Show">
+      <button type="button" aria-pressed="true" data-f="all">All</button>
+      <button type="button" aria-pressed="false" data-f="planned">Planned</button>
+      <button type="button" aria-pressed="false" data-f="organic">Organic</button>
+      <button type="button" aria-pressed="false" data-f="todo">Still to check</button>
+      <button type="button" aria-pressed="false" data-f="ok">Approved</button>
+      <button type="button" aria-pressed="false" data-f="change">Changes asked</button>
+    </div>
+  </section>
+
+  <section class="plan" id="plan" aria-label="The month plan"></section>
+
+  <section id="posts" class="posts" aria-label="Posts"></section>
+  <p class="empty" id="empty" hidden>Nothing here.</p>
+</main>
+
+<div class="dock">
+  <p id="dock-text"></p>
+  <button class="btn btn-go" type="button" id="send">Send to Foldline</button>
+</div>
+
+<dialog id="item-dlg" class="dlg drawer">
+  <form method="dialog" class="drawer-head"><button class="x" value="close" aria-label="Close">×</button></form>
+  <div class="drawer-body" id="item-body"></div>
+</dialog>
+
+<dialog id="needs-dlg" class="dlg" aria-labelledby="needs-h">
+  <form method="dialog" class="dlg-in">
+    <div class="dlg-head">
+      <h2 id="needs-h">What we need from you</h2>
+      <button class="x" value="close" aria-label="Close">×</button>
+    </div>
+    <p class="dlg-note">Each answer fills every post that uses it. You'll see the posts change as you type.</p>
+    <div id="needs-list" class="needs-list"></div>
+    <div class="dlg-foot"><button class="btn btn-go" value="close">Done</button></div>
+  </form>
+</dialog>
+
+<dialog id="send-dlg" class="dlg" aria-labelledby="send-h">
+  <form method="dialog" class="dlg-in">
+    <div class="dlg-head">
+      <h2 id="send-h">Send your answers</h2>
+      <button class="x" value="close" aria-label="Close">×</button>
+    </div>
+    <p class="dlg-note" id="send-note"></p>
+    <pre id="send-text" class="send-text" tabindex="0"></pre>
+    <div class="dlg-foot">
+      <button class="btn btn-line" type="button" id="copy">Copy</button>
+      <button class="btn btn-go" type="button" id="send-now">Send</button>
+    </div>
+  </form>
+</dialog>
+
+<noscript><p class="nojs">This page needs JavaScript to show your posts.</p></noscript>
+<script src="approvals.config.js"></script>
+<script src="approve.js"></script>
+</body>
+</html>
