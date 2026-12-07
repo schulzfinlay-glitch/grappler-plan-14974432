@@ -11,7 +11,7 @@ window.MONTH = {
   handle: 'grappler',            // the real handle is C06
   logo: 'clients/grappler/knot.svg',
   month: 'January 2027',
-  due: '2026-12-21',
+  due: '2026-12-14',
   from: 'Finlay at Foldline',
   intro: 'Two kinds of content this month. Planned posts are designed by us and shown here as they’ll look. Organic content is filmed and photographed at the gym; we show what kind of thing goes out and why, and send each one to you before it posts. Approve the plan, ask for changes, or fill in what we still need. About ten minutes.',
   theme: { ground: '#EDE6DA', paper: '#F6F1E8', ink: '#2A2420', clay: '#2E2723', clayInk: '#EFE8DC', ember: '#B93A26' },
