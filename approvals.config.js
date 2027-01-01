@@ -1,4 +1,4 @@
-/* Published 2026-12-29 by tools/publish.mjs */
+/* Published 2027-01-01 by tools/publish.mjs */
 window.APPROVALS = {
   "endpoint": "https://script.google.com/macros/s/AKfycbzmQLoZi2XgCq0FSMA0RmMjBmjZILfpGWeGjcy_Ss-dsq-WAj0IZXpq4ZQTEqon1sNw3Q/exec",
   "email": "",
